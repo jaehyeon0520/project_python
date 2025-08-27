@@ -1,0 +1,5 @@
+total 1
+drwxr-xr-x 1 User 197121  0  8월 27 15:49 ./
+drwxr-xr-x 1 User 197121  0  8월 27 15:43 ../
+-rw-r--r-- 1 User 197121 23  8월 27 15:45 main.py
+-rw-r--r-- 1 User 197121  0  8월 27 15:49 result.txt
